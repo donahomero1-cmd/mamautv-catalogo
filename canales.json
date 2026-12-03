@@ -1,6 +1,8 @@
 {
   "categories": [
-    "Deportes"
+    "Deportes",
+    "Peliculas y Series",
+    "Infantiles"
   ],
   "channels": [
     {
@@ -47,7 +49,7 @@
         "https://linear-408.frequency.stream/dist/vix/408/hls/master/playlist.m3u8"
       ],
       "headers": {
-        "User-Agent": ""
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "drm": null
     },
@@ -98,6 +100,48 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36"
       },
       "drm": null
+    },
+    {
+      "name": "Golden (control)",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/golden-mediano.png",
+      "category": "Peliculas y Series",
+      "epg_id": "AR - Golden",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://linear-408.frequency.stream/dist/vix/408/hls/master/playlist.m3u8"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": null
+    },
+    {
+      "name": "Cartoon Network",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/60/CH_LOGO/160/160/0/0/18422580072845.png",
+      "category": "Infantiles",
+      "epg_id": "AR - Cartoon Network",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://cdn.cvattv.com.ar/live/c3eds/CartoonNetwork/SA_Live_dash_enc_2A/CartoonNetwork.mpd"
+      ],
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          {
+            "kid": "e77eb4ef8dc7ad8191dc71d04f8fc3b3",
+            "key": "b4f9398a9261d11fcd6018acffab94d1"
+          }
+        ]
+      }
     }
   ]
 }
