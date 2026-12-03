@@ -23,9 +23,9 @@
     },
     {
       "name": "TNT Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/TNT_Sports_Logo_%28Latinoam%C3%A9rica%29.svg/512px-TNT_Sports_Logo_%28Latinoam%C3%A9rica%29.svg.png",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/tnt_sports-mediano.png%28Latinoam%C3%A9rica%29.svg.png",
       "category": "Deportes",
-      "epg_id": "",
+      "epg_id": "TNT Sports.ar",
       "resolve_url": "",
       "isLive": true,
       "isHD": true,
@@ -104,7 +104,7 @@
     {
       "name": "DW Español (control 2)",
       "logo": "",
-      "category": "Deportes",
+      "category": "Noticias",
       "epg_id": "",
       "resolve_url": "",
       "isLive": true,
@@ -116,9 +116,9 @@
       "drm": null
     },
     {
-      "name": "Canal 26 (control 3)",
+      "name": "Canal 26",
       "logo": "",
-      "category": "Deportes",
+      "category": "Noticias",
       "epg_id": "",
       "resolve_url": "",
       "isLive": true,
