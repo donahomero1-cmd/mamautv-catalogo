@@ -7,12 +7,12 @@
   "channels": [
     {
       "name": "ESPN Premium",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/ESPN_Premium_logo.svg/512px-ESPN_Premium_logo.svg.png",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/espn_premium-mediano.png",
       "category": "Deportes",
-      "epg_id": "",
+      "epg_id": "FOX Sports Premium.ar",
       "resolve_url": "",
       "isLive": true,
-      "isHD": true,
+      "isHD": false,
       "url": [
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8"
       ],
