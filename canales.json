@@ -87,9 +87,9 @@
     },
     {
       "name": "TyC Sports Arg",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/TyC_Sports_logo.svg/512px-TyC_Sports_logo.svg.png",
+      "logo": "https://i.imgur.com/hHbmzOZ.png",
       "category": "Deportes",
-      "epg_id": "",
+      "epg_id": "TyC Sports.ar",
       "resolve_url": "",
       "isLive": true,
       "isHD": true,
