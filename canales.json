@@ -130,49 +130,183 @@
       "drm": null
     },
     {
-      "name": "Golden (control)",
-      "logo": "https://imagenes.gatotv.com/logos/canales/claros/golden-mediano.png",
+      "name": "Universal Premiere",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/1285/CH_LOGO/160/160/0/0/62685863076950.png",
       "category": "Peliculas y Series",
-      "epg_id": "AR - Golden",
+      "epg_id": "",
       "resolve_url": "",
       "isLive": true,
       "isHD": true,
       "url": [
-        "https://linear-408.frequency.stream/dist/vix/408/hls/master/playlist.m3u8"
+        "https://a194live-pv-ta-amazon.akamaized.net/iad-nitro/live/clients/dash/enc/ciqsqqxp8g/out/v1/e9283351f50849a8ab602a894772649f/cenc.mpd"
       ],
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "drm": null
-    },
-    {
-      "name": "Cartoon Network",
-      "logo": "https://geo.edge.pontiscloud.com:9002/images/60/CH_LOGO/160/160/0/0/18422580072845.png",
-      "category": "Infantiles",
-      "epg_id": "AR - Cartoon Network",
-      "resolve_url": "",
-      "isLive": true,
-      "isHD": true,
-      "url": [
-        "https://cdn.cvattv.com.ar/live/c3eds/CartoonNetwork/SA_Live_dash_enc_2A/CartoonNetwork.mpd"
-      ],
-      "headers": {
-        "Origin": "https://portal.app.flow.com.ar",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "drm": {
         "scheme": "clearkey",
         "license_url": "",
         "keys": [
-          {
-            "kid": "e77eb4ef8dc7ad8191dc71d04f8fc3b3",
-            "key": "b4f9398a9261d11fcd6018acffab94d1"
-          }
+          { "kid": "547c1e15b8e93f1077d34f77a7ab018f", "key": "ba3f1a0580b46e371a6b02ef2ab2304f" }
         ]
       }
     },
     {
-      "name": "Cartoonito",
+      "name": "Universal Cinema",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/1282/CH_LOGO/160/160/0/0/21817888076947.png",
+      "category": "Peliculas y Series",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://a194live-pv-ta-amazon.akamaized.net/iad-nitro/live/clients/dash/enc/4zoxgjxgur/out/v1/390ab02862ab46e5a6c8bbffe63287aa/cenc.mpd"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          { "kid": "4b422371cef8a6c33602cd8fa4dbb66a", "key": "b18d165a30fb2e32df9596b723ffc9d6" }
+        ]
+      }
+    },
+    {
+      "name": "Universal Comedy",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/1283/CH_LOGO/160/160/0/0/94843453076948.png",
+      "category": "Peliculas y Series",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://a194live-pv-ta-amazon.akamaized.net/iad-nitro/live/clients/dash/enc/tcwhp6ginq/out/v1/a7f63b59eee140389a64ad9f23a9270c/cenc.mpd"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          { "kid": "2190c163d3128b9c19d72801b796fbe9", "key": "2003846bde96230830ddaa41232bee1f" }
+        ]
+      }
+    },
+    {
+      "name": "Universal Crime",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/1284/CH_LOGO/160/160/0/0/34307524076949.png",
+      "category": "Peliculas y Series",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://a194live-pv-ta-amazon.akamaized.net/iad-nitro/live/clients/dash/enc/xuvkx1kkfl/out/v1/6a977f46a77b4a03a1e55db484c1695a/cenc.mpd"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          { "kid": "cfc6790cbc2bc791b05c4f8f8126f5b5", "key": "b1c5b3c9a8ddc4badf5f49f8a989cf77" }
+        ]
+      }
+    },
+    {
+      "name": "HBO",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/hbo_latinoamerica-mediano.png",
+      "category": "Peliculas y Series",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://dtvott-abc.akamaized.net/dash_live_1140/manifest.mpd"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "https://listasm3u.live/keys/hbo.json",
+        "keys": []
+      }
+    },
+    {
+      "name": "Star Channel",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/star_channel-mediano.png",
+      "category": "Peliculas y Series",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://dtvott-abc.akamaized.net/dash_live_1196/manifest.mpd"
+      ],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "https://listasm3u.live/keys/star.json",
+        "keys": []
+      }
+    },
+    {
+      "name": "Cartoon Network HD",
+      "logo": "https://geo.edge.pontiscloud.com:9002/images/60/CH_LOGO/160/160/0/0/18422580072845.png",
+      "category": "Infantiles",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://chromecast.cvattv.com.ar/live/c3eds/CartoonNetwork/SA_Live_dash_enc_2A/CartoonNetwork.mpd"
+      ],
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          { "kid": "e77eb4ef8dc7ad8191dc71d04f8fc3b3", "key": "b4f9398a9261d11fcd6018acffab94d1" }
+        ]
+      }
+    },
+    {
+      "name": "Disney Channel",
+      "logo": "https://imagenes.gatotv.com/logos/canales/claros/disney_channel-mediano.png",
+      "category": "Infantiles",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://chromecast.cvattv.com.ar/live/c3eds/DisneyChannelHD/SA_Live_dash_enc_2A/DisneyChannelHD.mpd"
+      ],
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "drm": {
+        "scheme": "clearkey",
+        "license_url": "",
+        "keys": [
+          { "kid": "138981ed5f75527232593af4c92c9007", "key": "0f05c78bd7e8bc3e9e0f708c1424f34b" }
+        ]
+      }
+    },
+    {
+      "name": "Nick Clásico",
       "logo": "",
       "category": "Infantiles",
       "epg_id": "",
@@ -180,13 +314,13 @@
       "isLive": true,
       "isHD": true,
       "url": [
-        "https://playout.cdn.cartoonnetwork.com.br/playout_04/playlist.m3u8"
+        "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ddd7c348520b40009c347e2/master.m3u8"
       ],
       "headers": {},
       "drm": null
     },
     {
-      "name": "Cartoon Network Cortos",
+      "name": "Canela Kids",
       "logo": "",
       "category": "Infantiles",
       "epg_id": "",
@@ -194,7 +328,21 @@
       "isLive": true,
       "isHD": true,
       "url": [
-        "https://playout.cdn.cartoonnetwork.com.br/playout_02/playlist-720p.m3u8"
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=654"
+      ],
+      "headers": {},
+      "drm": null
+    },
+    {
+      "name": "Chiquilines",
+      "logo": "",
+      "category": "Infantiles",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://chiquilines-plex.amagi.tv/Chiquilines-plex/master_6.m3u8"
       ],
       "headers": {},
       "drm": null
