@@ -102,6 +102,34 @@
       "drm": null
     },
     {
+      "name": "DW Español (control 2)",
+      "logo": "",
+      "category": "Deportes",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8"
+      ],
+      "headers": {},
+      "drm": null
+    },
+    {
+      "name": "Canal 26 (control 3)",
+      "logo": "",
+      "category": "Deportes",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+      ],
+      "headers": {},
+      "drm": null
+    },
+    {
       "name": "Golden (control)",
       "logo": "https://imagenes.gatotv.com/logos/canales/claros/golden-mediano.png",
       "category": "Peliculas y Series",
@@ -142,6 +170,34 @@
           }
         ]
       }
+    },
+    {
+      "name": "Cartoonito",
+      "logo": "",
+      "category": "Infantiles",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://playout.cdn.cartoonnetwork.com.br/playout_04/playlist.m3u8"
+      ],
+      "headers": {},
+      "drm": null
+    },
+    {
+      "name": "Cartoon Network Cortos",
+      "logo": "",
+      "category": "Infantiles",
+      "epg_id": "",
+      "resolve_url": "",
+      "isLive": true,
+      "isHD": true,
+      "url": [
+        "https://playout.cdn.cartoonnetwork.com.br/playout_02/playlist-720p.m3u8"
+      ],
+      "headers": {},
+      "drm": null
     }
   ]
 }
